@@ -17,8 +17,8 @@
   --theme-backgroundCard: #0f0a2e;
   --theme-text: #94a3b8;
   --theme-textMuted: rgba(255, 255, 255, 0.7);
-  --theme-border: rgba(255, 255, 255, 0.2);
-  --theme-success: #43e97b;
+  --theme-border: rgba(25, 25, 25, 0.4);
+  --theme-success: #1ce05d;
 }
 
 body {

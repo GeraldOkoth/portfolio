@@ -235,7 +235,7 @@ function HomePage() {
                   View Projects
                 </a>
                 <a href="/contact" className="btn btn-secondary">
-                  Get Started
+                  Contact Me
                   <FaArrowRight className="btn-icon" />
                 </a>
               </motion.div>

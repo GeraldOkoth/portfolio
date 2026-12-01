@@ -27,7 +27,7 @@ const allProjects = [
     problemSolves:
       "Provides a centralized platform for potential clients and employers to view my projects, skills, and services in an engaging and professional manner.",
     createdAt: "2024-10-22T10:00:00Z",
-    updatedAt: "2026-11-22T01:41:00Z",
+    updatedAt: "2026-12-01T10:23:00Z",
     demo: "https://geraldokoth.vercel.app",
     github: "https://github.com/GeraldOkoth/portfolio",
   },
@@ -109,7 +109,7 @@ const allProjects = [
     problemSolves:
       "Provides users with a lightweight, persistent task management application that works without internet connection.",
     createdAt: "2025-06-22T10:00:00Z",
-    updatedAt: "2026-09-29T15:30:00Z",
+    updatedAt: "2026-11-29T15:30:00Z",
     github: "https://github.com/GeraldOkoth/dynamic-to-do-list-js",
     demo: "https://dynamic-to-do-list-js-peach.vercel.app/",
   },
@@ -192,7 +192,7 @@ const allProjects = [
     problemSolves:
       "Provides users with a simple tool for performing basic calculations directly in the browser without needing external software.",
     createdAt: "2026-11-04T10:08:21Z",
-    updatedAt: "2026-11-22T01:41:37Z",
+    updatedAt: "2026-11-29T01:41:37Z",
     demo: "https://jscalculator-beta.vercel.app/",
     github: "https://github.com/GeraldOkoth/JS_calculator",
   },
