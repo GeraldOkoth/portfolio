@@ -41,7 +41,7 @@ const allProjects = [
     description:
       "A weather dashboard application displaying current weather information and forecasts for various locations using REST API.",
     technologies: ["React", "JavaScript", "REST API", "Tailwind CSS"],
-    image: "/images/weather-dashboard.png",
+    image: "/images/weather-dashboard.jpg",
     features: [
       "Real-time weather data fetching",
       "Search functionality for different locations",
@@ -90,7 +90,7 @@ const allProjects = [
     id: "p4",
     type: "frontend",
     scale: "mini",
-    title: "Simple To Do List App",
+    title: "Task Flow",
     status: "in progress",
     description:
       "A to-do list application with advanced DOM manipulation, localStorage persistence, and dynamic task management.",
@@ -117,7 +117,7 @@ const allProjects = [
     id: "p5",
     type: "frontend",
     scale: "mini",
-    title: "Advanced To do List App",
+    title: "Quote Generator",
     status: "in progress",
     description:
       "An interactive web application focusing on dynamic content generation, data persistence, and JSON handling.",
@@ -283,7 +283,7 @@ const allProjects = [
     description:
       "A modern and responsive weather dashboard UI design created in Figma with focus on data visualization.",
     technologies: ["Figma", "UI Design", "UX Design", "Prototyping"],
-    image: "/images/weather-dashboard.png",
+    image: "/images/weather-dashboard.jpg",
     features: [
       "Modern and clean interface",
       "Responsive layout design",
