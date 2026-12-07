@@ -218,9 +218,9 @@ const allProjects = [
       "Maintaining design consistency, creating responsive layouts in Figma, user testing and feedback implementation.",
     problemSolves:
       "Provides a reference design for building modern portfolio websites with excellent UX.",
-    createdAt: "2025-06-15T10:00:00Z",
-    updatedAt: "2025-06-15T10:00:00Z",
-    demo: "https://www.figma.com/proto/yfdgqxEwlKfLn0VniPR1Bw/Homepage--Copy-?node-id=3558-0&p=f&t=qxPSwRJODEMjHunt-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1",
+    createdAt: "202-06-15T10:00:00Z",
+    updatedAt: "2026-12-05T10:56:00Z",
+    demo: "https://www.figma.com/proto/9XnDkxThivZIAQu7ODeNLu/headphones-Copy?node-id=0-362&t=pPsINwmCsiM5zMIT-1",
   },
   {
     id: "p9",
