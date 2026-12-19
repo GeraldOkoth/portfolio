@@ -565,6 +565,47 @@ const allProjects = [
     updatedAt: "2025-08-12T10:00:00Z",
     demo: "/images/choir-recruitment-poster.webp",
   },
+  {
+    id: "p24",
+    type: "frontend",
+    scale: "major",
+    title: "Enrique Studios Website",
+    status: "in progress",
+
+    description:
+      "A bilingual (English/Swahili) website for a Nairobi music production studio. Visitors can browse services, book sessions from a live calendar, pay with M-Pesa, watch past projects and listen to protected audio previews.",
+    technologies: [
+      "HTML",
+      "JavaScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "SQLite",
+      "Safaricom Daraja API",
+      "Nodemailer",
+    ],
+    image: "/images/enrique-studios-thumbnail.png",
+    features: [
+      "Live studio booking calendar showing available and booked sessions",
+      "M-Pesa Paybill checkout using Daraja STK Push",
+      "English and Swahili language switch",
+      "Hoverable service cards with smooth zoom animation",
+      "Embedded YouTube projects and listen-only audio previews",
+      "Owner admin page to confirm bookings and view payments",
+      "Email alerts for new bookings and payments",
+      "Customer reviews and a Buy me a Coffee tipping page",
+      "Responsive design with Tailwind CSS",
+    ],
+    reasonForBuilding:
+      "To build a complete client project from design to deployment: a real booking and payment flow for a music studio, with a Node.js backend, a database, and a managed host with a custom domain.",
+    challengesFaced:
+      "Integrating Daraja STK Push and confirming payments through callbacks, calculating checkout totals on the server so prices cannot be tampered with, preventing double bookings, streaming audio without exposing download links, and building the Swahili translation layer.",
+    problemSolves:
+      "Replaces back-and-forth calls and messages with online bookings and M-Pesa payments, shows the studio's work in one place, and protects the studio's recorded audio from casual downloading.",
+    createdAt: "2026-12-15T10:00:00Z",
+    updatedAt: "2026-12-19T12:00:00Z",
+    // demo: "https://enriquestudios.co.ke",
+  },
 ];
 
 const categoryTabs = ["frontend", "uiux", "graphic"];
