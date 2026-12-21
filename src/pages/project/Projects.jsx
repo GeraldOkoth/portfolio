@@ -567,7 +567,7 @@ const allProjects = [
   },
   {
     id: "p24",
-    type: "frontend",
+    type: "fullstack",
     scale: "major",
     title: "Enrique Studios Website",
     status: "in progress",
@@ -606,9 +606,53 @@ const allProjects = [
     updatedAt: "2026-12-19T12:00:00Z",
     // demo: "https://enriquestudios.co.ke",
   },
+  {
+    id: "p25",
+    type: "fullstack",
+    scale: "major",
+    title: "St. Augustine Chaplaincy Website",
+    status: "in progress",
+
+    description:
+      "A website for the St. Augustine Catholic Chaplaincy at Machakos University. Visitors can read about the chaplaincy and its executive, explore groups and jumuias, see events and photos, send prayer requests and support the chaplaincy through M-Pesa. The site changes colour with the Church's liturgical season.",
+    technologies: [
+      "HTML",
+      "JavaScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Safaricom Daraja API",
+      "Nodemailer",
+      "Render",
+    ],
+    image: "/images/st_augustine_chaplaincy_thumbnail.png",
+    features: [
+      "Site colours that follow the liturgical season (purple, green, red, white) automatically",
+      "Home page with a darkened hero photo, Mass times and upcoming events",
+      "About page with the chaplain, chaplaincy history and an executive chart ordered by rank",
+      "Group pages for the choir, vocation, liturgical dancers, Precious Ladies and Pioneers, each with overview, meetings and activities, leadership and photos",
+      "Jumuias page with hoverable cards that zoom and fade on hover, each opening its own page",
+      "Leaders and executive members submit their own profiles, shown in order of rank after admin approval",
+      "Admin page to edit all content, upload photos and approve submissions with one click",
+      "Contact and prayer request forms with email alerts",
+      "Gallery with year filters and a photo viewer",
+      "M-Pesa support section with Paybill details and a Daraja STK Push form",
+      "Responsive and accessible design with smooth page transitions",
+    ],
+    reasonForBuilding:
+      "To build a complete website for a real community, from planning and design to a deployed full-stack app with a database, an admin page and online giving, using a clear frontend and backend structure.",
+    challengesFaced:
+      "Working out the liturgical season from the date of Easter so the colours change on their own, modelling groups and jumuias as parent and child groups, ordering leaders by rank, keeping contact details private unless a person agrees to share them, storing uploaded photos in PostgreSQL so no server disk is needed, wiring Daraja STK Push callbacks, and deploying a frontend and backend monorepo on Render.",
+    problemSolves:
+      "Gives the chaplaincy one place to share its Mass times, events, groups and leadership, lets members submit their own profiles for approval, lets the chaplaincy update the site without a developer, and makes it easy to give and to ask for prayer.",
+    createdAt: "2026-12-19T10:00:00Z",
+    updatedAt: "2026-12-21T01:00:00Z",
+    // demo: "https://your-service.onrender.com",
+  },
 ];
 
-const categoryTabs = ["frontend", "uiux", "graphic"];
+const categoryTabs = ["frontend", "uiux", "graphic", "fullstack"];
 const sortTabs = ["latest", "oldest"];
 const scaleTabs = ["all", "major", "mini"];
 
