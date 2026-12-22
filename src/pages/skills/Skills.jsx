@@ -19,6 +19,7 @@ import {
   SiTailwindcss,
   SiVercel,
   SiNetlify,
+  SiRender,
 } from "react-icons/si";
 import { DiPhotoshop } from "react-icons/di";
 import { TbBrandAdobePremiere } from "react-icons/tb";
@@ -162,6 +163,13 @@ const Skills = () => {
         icon: <SiNetlify />,
         level: 60,
         color: "#014847",
+      },
+      {
+        id: "render",
+        name: "Render",
+        icon: <SiRender />,
+        level: 40,
+        color: "#F24E1E",
       },
     ],
   };
